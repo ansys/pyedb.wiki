@@ -1,0 +1,51 @@
+# Option 1. Install from PyAEDT installer
+
+This is the automation installation. PyAEDT installer installs both PyAEDT and PyEDB. It creates a Python virtual environment in %AppData%\.pyaedt_env\ using Python from AEDT standard installation folder. The PyAEDT buttons will show up in AEDT-> Automation tab.
+
+Follow the guide from [here](https://aedt.docs.pyansys.com/version/stable/Getting_started/Installation.html#install-from-pyaedt-installer)
+
+# Option 2. Install through uv
+
+1. Install uv.
+Open PowerShell and run:
+```
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+Then reopen PowerShell and check:
+```
+uv --version
+```
+
+2. Install Python
+```
+uv python install 3.12
+```
+See installed Python versions
+```
+uv python list
+```
+Pin Python if there are multiple Python versions installed
+```
+uv python pin 3.12
+```
+
+
+3. Install PyEDB in a virtual environment
+Create a virtual environement in a uv project
+```
+uv init pyaedt-env
+cd pyaedt-env
+uv venv
+uv .venv\Scripts\activate
+```
+
+Add PyAEDT library. PyEDB will be installed together.
+```
+uv add pyaedt
+```
+Check PyAEDT and PyEDB versions
+```
+uv pip show pyaedt pyedb
+```
+
+
