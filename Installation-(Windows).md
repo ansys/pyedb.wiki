@@ -48,7 +48,7 @@ Check PyAEDT and PyEDB versions
 uv pip show pyaedt pyedb
 ```
 
-# Option 3. Install by reusing Python from AEDT installation
+# Option 3. Install reusing Python from AEDT installation
 Python comes with AEDT installation. It can be used to create virtual environment
 ```
 "C:\Program Files\ANSYS Inc\v252\AnsysEM\common\commonfiles\CPython\3_10\winx64\python\python.exe" -m venv .venv
