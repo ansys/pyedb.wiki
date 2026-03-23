@@ -11,20 +11,20 @@ uv pip install -U pyedb
 
 Get Dev version
 ```
-pip install git+https://github.com/ansys/pyaedt.git@main"
+pip install git+https://github.com/ansys/pyedb.git@main"
 ```
 Or
 ```
-uv pip install git+https://github.com/ansys/pyaedt.git@main"
+uv pip install git+https://github.com/ansys/pyedb.git@main"
 ```
 
 Get a specific branch
 ```
-pip install git+https://github.com/ansys/pyaedt.git@[branch_name]"
+pip install git+https://github.com/ansys/pyedb.git@[branch_name]"
 ```
 Or
 ```
-uv pip install git+https://github.com/ansys/pyaedt.git@[branch_name]"
+uv pip install git+https://github.com/ansys/pyedb.git@[branch_name]"
 ```
 To switch another branch. It has to first reserse back to the released version.
 
