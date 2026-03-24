@@ -1,8 +1,7 @@
 # Table of Contents
-1. Installation
-    1. [Option 1. Install from PyAEDT installer](#Option-1-Install-from-PyAEDT-installer)
-    2. [Option 2. Install through uv](#Option-2-Install-through-uv)
-    3. [Option 3. Install reusing Python from AEDT installation](#Option-3-Install-reusing-Python-from-AEDT-installation)
+1. [Option 1. Install from PyAEDT installer](#Option-1-Install-from-PyAEDT-installer)
+2. [Option 2. Install through uv](#Option-2-Install-through-uv)
+3. [Option 3. Install reusing Python from AEDT installation](#Option-3-Install-reusing-Python-from-AEDT-installation)
 
 ---
 
