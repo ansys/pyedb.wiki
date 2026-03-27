@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Option 1. Install from PyAEDT installer](#Option-1-Install-from-PyAEDT-installer)
-2. [Option 2. Install through uv](#Option-2-Install-through-uv)
+2. [Option 2. Install through pip](#Option-2-Install-through-pip)
+3. [Option 3. Install using uv](#Option-3-Install-using-uv)
 
 ---
 
@@ -14,8 +15,22 @@ A Python virtual environment is created in `%AppData%\.pyaedt_env\3_10` using Py
 %AppData%\.pyaedt_env\3_10\Scripts\activate
 ```
 
-## Option 2. Install through uv
-This option is recommended if you want to write your own sccript. You have full control of the Python environment.
+## Option 2. Install through pip
+This option is recommended if you want to write your own script. You have full control of the Python environment.
+
+```
+pip install pyaedt
+```
+
+PyEDB is a dependency to PyAEDT.
+
+Check PyAEDT and PyEDB versions
+```
+pip show pyaedt pyedb
+```
+
+## Option 3. Install using uv
+This option is recommended if you want to write your own script. You have full control of the Python environment.
 1. Install uv.
 Open PowerShell and run:
 ```
