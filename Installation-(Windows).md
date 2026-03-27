@@ -62,7 +62,7 @@ Create a virtual environement in a uv project
 uv init pyaedt-env
 cd pyaedt-env
 uv venv
-uv .venv\Scripts\activate
+.venv\Scripts\activate
 ```
 
 Add PyAEDT library. PyEDB will be installed together.
