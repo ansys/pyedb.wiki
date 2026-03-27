@@ -26,9 +26,9 @@ Or
 ```
 uv pip install git+https://github.com/ansys/pyedb.git@[branch_name]"
 ```
-To switch another branch. It has to first reserse back to the released version.
+To switch to another branch. It has to first revert back to the released version.
 
-Reverse to released version 
+Revert to released version 
 ```
 pip install -U pyedb
 ```
