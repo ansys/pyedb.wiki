@@ -57,11 +57,18 @@ uv python pin 3.12
 
 3. Install PyEDB in a virtual environment
 
-Create a virtual environement in a uv project
+Create a uv project
+
 ```
 uv init pyaedt-env
+```
+Create a virtual environment
+```
 cd pyaedt-env
 uv venv
+```
+Activate the environment
+```
 .venv\Scripts\activate
 ```
 
@@ -72,4 +79,9 @@ uv add pyaedt
 Check PyAEDT and PyEDB versions
 ```
 uv pip show pyaedt pyedb
+```
+
+Launch Python console
+```
+uv run python
 ```
