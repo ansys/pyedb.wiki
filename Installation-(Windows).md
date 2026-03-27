@@ -1,6 +1,6 @@
 # Table of Contents
-[Option 1. Install from PyAEDT installer](#Option-1-Install-from-PyAEDT-installer)
-[Option 2. Install through uv](#Option-2-Install-through-uv)
+1. [Option 1. Install from PyAEDT installer](#Option-1-Install-from-PyAEDT-installer)
+2. [Option 2. Install through uv](#Option-2-Install-through-uv)
 
 ---
 
