@@ -26,12 +26,12 @@ pip install -U pyedb
 
 Get Dev version
 ```
-pip install git+https://github.com/ansys/pyedb.git@main"
+pip install git+https://github.com/ansys/pyedb.git@main
 ```
 
 Get a specific branch
 ```
-pip install git+https://github.com/ansys/pyedb.git@[branch_name]"
+pip install git+https://github.com/ansys/pyedb.git@[branch_name]
 ```
 
 To switch to another branch. It has to first revert back to the released version.
