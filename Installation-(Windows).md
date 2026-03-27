@@ -1,7 +1,6 @@
 # Table of Contents
 1. [Option 1. Install from PyAEDT installer](#Option-1-Install-from-PyAEDT-installer)
 2. [Option 2. Install through uv](#Option-2-Install-through-uv)
-3. [Option 3. Install reusing Python from AEDT installation](#Option-3-Install-reusing-Python-from-AEDT-installation)
 
 ---
 
@@ -53,21 +52,4 @@ uv add pyaedt
 Check PyAEDT and PyEDB versions
 ```
 uv pip show pyaedt pyedb
-```
-
-## Option 3. Install reusing Python from AEDT installation
-This option is recommended if you don't have write access to C drive. Python comes with AEDT installation. It can be used to create virtual environment
-```
-"C:\Program Files\ANSYS Inc\v252\AnsysEM\common\commonfiles\CPython\3_10\winx64\python\python.exe" -m venv .venv
-.venv\Scripts\activate
-```
-
-Install PyAEDT and PyEDB
-```
-pip install pyaedt
-```
-
-Check PyAEDT and PyEDB versions
-```
-pip show pyaedt pyedb
 ```
