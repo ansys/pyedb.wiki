@@ -1,4 +1,5 @@
-Install Git Linux
+# Install Git 
+## Linux
 
 1. Compile Git locally
 ```
@@ -16,7 +17,7 @@ make && make install
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
-
+# Manage PyEDB Library
 Upgrade PyEDB
 
 ```
