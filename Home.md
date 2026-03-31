@@ -1,7 +1,8 @@
 # Welcome to the pyedb wiki!
 
-* [Installation (Windows)](https://github.com/ansys/pyedb/wiki/Installation-(Windows))
-* [Manage PyEDB Library](https://github.com/ansys/pyedb/wiki/Use-Git-to-manage-PyEDB-library)
+- Installation
+  - [Easy installation with PyAEDT installer](https://github.com/ansys/pyedb/wiki/Installation-pyaedt_installer)
+  - [Install from pip](https://github.com/ansys/pyedb/wiki/Installation-install_from_pip)
 
 # Learning Resources
 - Ansys Invovation Space
