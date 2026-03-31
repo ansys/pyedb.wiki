@@ -12,7 +12,7 @@ sudo apt install dotnet-sdk-8.0    # Ubuntu / Debian
 
 ✅ User-local install (no root)
 ```bash
-tar -xzf dotnet-sdk-<version>-linux-x64.tar.gz -C $HOME/dotnet
+tar -xzf dotnet-sdk-8.0.401-linux-x64.tar.gz -C $HOME/dotnet
 export PATH=$HOME/dotnet:$PATH
 ```
 
