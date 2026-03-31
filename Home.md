@@ -1,5 +1,3 @@
-# Welcome to the pyedb wiki!
-
 # Installation
 - [Easy installation with PyAEDT installer](https://github.com/ansys/pyedb/wiki/Installation-pyaedt_installer)
 - [Install from pip](https://github.com/ansys/pyedb/wiki/Installation-install_from_pip)
