@@ -3,6 +3,10 @@
 - [Install from pip](https://github.com/ansys/pyedb/wiki/Installation-install_from_pip)
 - [Install Required Dependencies on Linux](https://github.com/ansys/pyedb/wiki/Installation-install_required_dependencies_on_Linux)
 
+# Tutorial
+
+- [Chapter 1 Introcution to PyAEDT - The Core Engine for PCB Automation](https://github.com/ansys/pyedb/wiki/Tutorial_chapter_1_introduction)
+
 # Learning Resources
 - Ansys Invovation Space
   - [Introduction to Python (Free)](https://innovationspace.ansys.com/product/intro-to-python/)
