@@ -3,6 +3,7 @@
 # Installation
 - [Easy installation with PyAEDT installer](https://github.com/ansys/pyedb/wiki/Installation-pyaedt_installer)
 - [Install from pip](https://github.com/ansys/pyedb/wiki/Installation-install_from_pip)
+- [Install Required Dependencies on Linux](https://github.com/ansys/pyedb/wiki/Installation-install_required_dependencies_on_Linux)
 
 # Learning Resources
 - Ansys Invovation Space
