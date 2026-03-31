@@ -65,7 +65,7 @@ uv init pyaedt-env
 Create a virtual environment
 ```
 cd pyaedt-env
-uv venv
+uv venv --python 3.12
 ```
 Activate the environment
 ```
