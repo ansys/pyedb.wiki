@@ -30,12 +30,12 @@ A typical SI/PI workflow looks like this:
     HFSS / SIwave Simulation
 
 Key Responsibilities
-	•	PyEDB
-	•	Focus: Pre-processing and model preparation
-	•	Objects: Nets, Vias, Stackup, Components
-	•	PyAEDT
-	•	Focus: Simulation setup and execution
-	•	Objects: Setups, Sweeps, Reports
+	- PyEDB
+	- Focus: Pre-processing and model preparation
+	- Objects: Nets, Vias, Stackup, Components
+	- PyAEDT
+	- Focus: Simulation setup and execution
+	- Objects: Setups, Sweeps, Reports
 
 👉 In short:
 
@@ -54,9 +54,9 @@ The answer lies in three key advantages:
 1. Scalability
 
     Example tasks:
-        •	Modify the width of hundreds of nets
-        •	Automatically widen all power nets
-        •	Create ports in batch
+        - Modify the width of hundreds of nets
+        - Automatically widen all power nets
+        - Create ports in batch
 
     👉 GUI: repetitive manual work
 
@@ -158,20 +158,20 @@ Direct programmatic access to PCB structures
 ## 1.6 Key Characteristics of PyEDB
 
 1. Headless Operation
-	•	No GUI required
-	•	Can run on servers
-	•	Ideal for batch processing
+	- No GUI required
+	- Can run on servers
+	- Ideal for batch processing
 
 2. Object-Oriented API
-	•	Nets, Vias, Stackup are all objects
-	•	Easy to extend and customize workflows
+	- Nets, Vias, Stackup are all objects
+	- Easy to extend and customize workflows
 
 3. Native Python Integration
 
     PyEDB can be combined with:
-	•	numpy for data analysis
-	•	pandas for reporting
-	•	Custom scripts for automation
+	- numpy for data analysis
+	- pandas for reporting
+	- Custom scripts for automation
 
 
 ## 1.7 The Right Way to Learn PyEDB
