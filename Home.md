@@ -6,6 +6,7 @@
 # Tutorial
 
 - [Chapter 1 Introcution to PyAEDT - The Core Engine for PCB Automation](https://github.com/ansys/pyedb/wiki/Tutorial_chapter_1_introduction)
+- [Chapter 2 First PyEDB Project](https://github.com/ansys/pyedb/wiki/Tutorial-chapter_2_first_pyedb_project)
 
 # Learning Resources
 - Ansys Invovation Space
@@ -19,3 +20,4 @@
 # Useful links
 - [PyAEDT documentation](https://aedt.docs.pyansys.com)
 - [PyEDB documentation](https://edb.docs.pyansys.com)
+- [PyOptiSLang documentation](https://optislang.docs.pyansys.com)
