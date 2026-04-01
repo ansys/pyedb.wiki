@@ -200,4 +200,4 @@ h3d.release_desktop(False, False)
 
 You should have AEDT open.
 
-![alt](https://github.com/ansys/pyedb/wiki/Tutorial_pictures/ch2_hfss3dlayout.png)
+![alt](/Tutorial_pictures/ch2_hfss3dlayout.png)
