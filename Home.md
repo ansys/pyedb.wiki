@@ -1,12 +1,12 @@
 # Installation
 - [Easy installation with PyAEDT installer](Installation-pyaedt_installer)
-- [Install from pip](https://github.com/ansys/pyedb/wiki/Installation-install_from_pip)
-- [Install Required Dependencies on Linux](https://github.com/ansys/pyedb/wiki/Installation-install_required_dependencies_on_Linux)
+- [Install from pip](Installation-install_from_pip)
+- [Install Required Dependencies on Linux](Installation-install_required_dependencies_on_Linux)
 
 # Tutorial
 
-- [Chapter 1 Introcution to PyAEDT - The Core Engine for PCB Automation](https://github.com/ansys/pyedb/wiki/Tutorial_chapter_1_introduction)
-- [Chapter 2 First PyEDB Project](https://github.com/ansys/pyedb/wiki/Tutorial-chapter_2_first_pyedb_project)
+- [Chapter 1 Introcution to PyAEDT - The Core Engine for PCB Automation](Tutorial_chapter_1_introduction)
+- [Chapter 2 First PyEDB Project](Tutorial-chapter_2_first_pyedb_project)
 
 # Learning Resources
 - Ansys Invovation Space
