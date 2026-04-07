@@ -8,8 +8,12 @@
 - [Chapter 1 Introcution to PyAEDT - The Core Engine for PCB Automation](Tutorial_chapter_1_introduction)
 - [Chapter 2 First PyEDB Project](Tutorial-chapter_2_first_pyedb_project)
 
+# Show and Tell
+- [Create RF trace taper](https://github.com/ansys/pyedb/discussions/2011)
+- [Replace capacitors with ports](https://github.com/ansys/pyedb/discussions/1580)
+
 # Learning Resources
-- Ansys Invovation Space
+- Ansys Innovation Space
   - [Introduction to Python (Free)](https://innovationspace.ansys.com/product/intro-to-python/)
 
 - Ansys Learning Hub
