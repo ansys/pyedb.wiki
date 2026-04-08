@@ -1,6 +1,6 @@
 # Installation
 - [Easy installation with PyAEDT installer](Installation-pyaedt_installer)
-- [Install from pip](Installation-install-from-pip)
+- [Install from pip](Installation-install_from_pip)
 - [Install Required Dependencies on Linux](Installation-install_required_dependencies_on_Linux)
 
 # Tutorial
