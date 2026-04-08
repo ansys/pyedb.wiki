@@ -4,6 +4,7 @@ PyAEDT and PyEDB are available on PyPI.
 
 UV is an ultra-fast, lightweight Python package manager that promises to eliminate the headaches of managing dependencies in Python projects. This guide uses uv to manage Python environment and packages.
 
+
 ## 1. Install UV
 
 ✅ Windows (PowerShell)
@@ -84,6 +85,8 @@ Activate the environment
 ```powershell
 source .venv/bin/activate
 ```
+
+❗Always call Python from this virtual environment. See https://github.com/astral-sh/python-build-standalone/issues/596 for more information.
 
 ## 4. Install PyAEDT/PyEDB
 
