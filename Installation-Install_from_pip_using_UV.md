@@ -22,6 +22,7 @@ py --version
 
 ```powershell
 python -m venv pyaedt_venv
+# Activate this env
 pyaedt_venv\Scripts\activate
 ```
 
@@ -29,11 +30,13 @@ pyaedt_venv\Scripts\activate
 
 ```
 python3 -m venv ~/pyaedt_venv
+# Activate this env
 source ~/pyaedt_venv/bin/activate
 ```
 
 
-## 3. Upgrade pip and install UV
+## 3. Upgrade pip and install uv
+We are going to install uv in this environment for compatibility reason.
 ```
 python -m pip install --upgrade pip
 pip install uv
@@ -42,7 +45,7 @@ uv pip install pyaedt[all]
 
 ## 4. Install PyAEDT/PyEDB
 
-PyEDB will be installed together. When PyAEDT is installed, PyEDB is installed automatically.
+When PyAEDT is installed, PyEDB is installed automatically.
 ```powershell
 uv add pyaedt[all]
 ```
