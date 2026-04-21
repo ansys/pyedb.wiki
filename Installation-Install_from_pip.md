@@ -30,7 +30,8 @@ pyaedt_venv\Scripts\activate
 python3 -m venv ~/pyaedt_venv
 # Activate this env
 source ~/pyaedt_venv/bin/activate
-```'
+```
+
 ## 3. Upgrade pip and install uv
 
 UV is an ultra-fast, lightweight Python package manager. We are going to use uv to install Python libraries.
