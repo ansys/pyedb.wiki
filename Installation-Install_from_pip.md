@@ -2,8 +2,6 @@
 
 PyAEDT and PyEDB are available on PyPI. 
 
-UV is an ultra-fast, lightweight Python package manager that promises to eliminate the headaches of managing dependencies in Python projects. This guide uses uv to manage Python environment and packages.
-
 ## 1. Install Python
 
 Install Python 3.10 or a supported newer version from the official Python downloads page:
@@ -32,11 +30,11 @@ pyaedt_venv\Scripts\activate
 python3 -m venv ~/pyaedt_venv
 # Activate this env
 source ~/pyaedt_venv/bin/activate
-```
-
-
+```'
 ## 3. Upgrade pip and install uv
-We are going to install uv in this environment for compatibility reason.
+
+UV is an ultra-fast, lightweight Python package manager. We are going to use uv to install Python libraries.
+
 ```
 python -m pip install --upgrade pip
 pip install uv
