@@ -1,4 +1,4 @@
-# Install from pip using UV
+# Install from pip
 
 PyAEDT and PyEDB are available on PyPI. 
 
