@@ -39,14 +39,13 @@ UV is an ultra-fast, lightweight Python package manager. We are going to use uv 
 ```
 python -m pip install --upgrade pip
 pip install uv
-uv pip install pyaedt[all]
 ```
 
 ## 4. Install PyAEDT/PyEDB
 
 When PyAEDT is installed, PyEDB is installed automatically.
 ```powershell
-uv add pyaedt[all]
+uv pip install pyaedt[all]
 ```
 Check PyAEDT and PyEDB versions
 ```powershell
@@ -56,5 +55,6 @@ uv pip show pyaedt pyedb
 ## 5. Update PyAEDT and PyEDB
 
 ```powershell
-uv add pyaedt pyedb --upgrade
+uv pip install -U pyaedt
+uv pip install -U pyedb
 ```
