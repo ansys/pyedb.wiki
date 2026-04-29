@@ -11,7 +11,7 @@ https://www.python.org/downloads/
 Verify the installation:
 
 ```powershell
-py --version
+python --version
 ```
 
 ## 2. Create a virtual environment
