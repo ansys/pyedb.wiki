@@ -18,8 +18,11 @@
 - [IC-Package-PCB examples](https://examples.aedt.docs.pyansys.com/version/dev/examples/high_frequency/layout/index.html)
 
 ## Show and Tell
-- [Create RF trace taper](https://github.com/ansys/pyedb/discussions/2011)
-- [Replace capacitors with ports](https://github.com/ansys/pyedb/discussions/1580)
+
+- [Create RF trace taper](https://github.com/ansys/pyedb/discussions/2011) [PyEDB]
+- [Replace capacitors with ports](https://github.com/ansys/pyedb/discussions/1580) [PyEDB]
+- [Use Modelithics model in Circuit](https://github.com/ansys/pyaedt/discussions/7608) [PyAEDT]
+- [Create an optislang project with an AEDT node](https://github.com/ansys/pyaedt/discussions/7481) [PyOptiSlang]
 
 # Useful links
 - [PyAEDT documentation](https://aedt.docs.pyansys.com)
