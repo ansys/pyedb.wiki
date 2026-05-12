@@ -48,6 +48,8 @@ You will find the downloaded EDB in
 ## 2.2 Explore EDB
 
 ```python
+from pyedb import Edb
+
 # Open EDB
 edb = Edb("D:/pyaedt/edb/ANSYS-HSD_V1.aedb", version="2025.2")
 
