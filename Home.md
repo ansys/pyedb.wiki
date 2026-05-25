@@ -23,7 +23,7 @@
 - [Create RF trace taper](https://github.com/ansys/pyedb/discussions/2011) [PyEDB]
 - [Replace capacitors with ports](https://github.com/ansys/pyedb/discussions/1580) [PyEDB]
 - [Use Modelithics model in Circuit](https://github.com/ansys/pyaedt/discussions/7608) [PyAEDT]
-- [Create an optislang project with an AEDT node](https://github.com/ansys/pyaedt/discussions/7481) [PyOptiSlang]
+- [Create an optislang project with an AEDT node](https://github.com/ansys/pyoptislang/discussions/574) [PyOptiSlang]
 
 # Useful links
 - [PyAEDT documentation](https://aedt.docs.pyansys.com)
