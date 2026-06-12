@@ -1,4 +1,7 @@
 # Git Installation 
+
+Git is only required if you want to get PyAEDT/PyEDB development version.
+
 ## Linux
 
 1. Compile Git locally
