@@ -1,7 +1,6 @@
 # Install Required Dependencies on Linux
 
-## Install .NET
-PyPEDB requires .NET 6.0 or above. Most Linux distributions **do not include .NET (.NET SDK or runtime) by default**. You must install it explicitly using one of these methods:
+For ansys electronics version below 2026 R1, PyEDB requires .NET 6.0 or above. Most Linux distributions **do not include .NET (.NET SDK or runtime) by default**. You must install it explicitly using one of these methods:
 
 ✅ Package manager (require root)
 
