@@ -30,42 +30,13 @@ git --version
 
 ## Basic Git Operations
 
-Clone a repository
-```
-git clone https://github.com/ansys/pyedb.git
-```
-
-Check status
-```
-git status
-```
-
-Create a new branch
-```
-git checkout -b [branch_name]
-```
-
-Switch to an existing branch
-```
-git checkout [branch_name]
-```
-
-Stage changes
-```
-git add [file_name]
-```
-
-Commit changes
-```
-git commit -m "commit message"
-```
-
-Push changes
-```
-git push origin [branch_name]
-```
-
-Pull latest changes
-```
-git pull origin [branch_name]
-```
+| Operation | Command |
+|-----------|---------|
+| Clone a repository | `git clone https://github.com/ansys/pyedb.git` |
+| Check status | `git status` |
+| Create a new branch | `git checkout -b [branch_name]` |
+| Switch to an existing branch | `git checkout [branch_name]` |
+| Stage changes | `git add [file_name]` |
+| Commit changes | `git commit -m "commit message"` |
+| Push changes | `git push origin [branch_name]` |
+| Pull latest changes | `git pull origin [branch_name]` |
